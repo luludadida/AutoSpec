@@ -1,0 +1,26 @@
+{
+  "name": "auto-oracle",
+  "version": "0.1.0",
+  "description": "汽车产品智能定义引擎 — Automotive Product Planning Engine",
+  "scripts": {
+    "setup:all": "npm run setup:backend && npm run setup:frontend",
+    "setup:backend": "pip install -r requirements.txt --break-system-packages",
+    "setup:frontend": "cd frontend && npm install",
+    "dev": "concurrently \"python main.py --web\" \"cd frontend && npm run dev\"",
+    "start": "python main.py --web",
+    "demo:l9": "python main.py --seed data/seeds/example_lixiang_l9.json",
+    "demo:new": "python main.py --seed data/seeds/example_new_product_24m.json",
+    "demo:query": "python main.py --query '理想L9一年后的产品应该搭载哪些配置，才能在市场竞争中胜出'"
+  },
+  "keywords": ["automotive", "product-planning", "multi-agent", "AI", "swarm-intelligence"],
+  "license": "AGPL-3.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourname/AutoOracle"
+  },
+  "acknowledgements": {
+    "MiroFish": "https://github.com/666ghj/MiroFish",
+    "OASIS": "https://github.com/camel-ai/oasis",
+    "CAMEL-AI": "https://github.com/camel-ai/camel"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "_comment": "AutoOracle 种子数据示例 — 全新车型定义（两年后上市）",
+  "_usage": "python main.py --seed data/seeds/example_new_product_24m.json",
+  "_scenario": "某自主品牌规划一款20-25万纯电轿车，24个月后上市",
+  
+  "product_name": "Project Phoenix（代号：凤凰）",
+  "planning_mode": "new",
+  "planning_horizon_months": 24,
+  
+  "target_product": {
+    "name": "凤凰（代号）",
+    "price_band": [19.99, 26.99],
+    "body_style": "轿车",
+    "powertrain": "纯电",
+    "target_segment": "premium",
+    "current_configs": {},
+    "current_sales_monthly": null,
+    "user_pain_points": []
+  },
+  
+  "primary_competitors": [
+    {
+      "name": "特斯拉Model 3",
+      "price_band": [23.59, 33.59],
+      "key_strengths": ["品牌光环", "FSD潜力", "OTA更新快", "驾驶质感"],
+      "known_weaknesses": ["内饰廉价感", "国产座舱弱", "服务差", "保值率下降"],
+      "estimated_sales_monthly": 25000
+    },
+    {
+      "name": "小米SU7",
+      "price_band": [21.59, 29.99],
+      "key_strengths": ["设计感强", "米生态联动", "性价比高", "年轻品牌调性"],
+      "known_weaknesses": ["交付等待长", "品牌历史短", "服务网络稀"],
+      "estimated_sales_monthly": 20000
+    },
+    {
+      "name": "比亚迪汉EV",
+      "price_band": [17.98, 25.98],
+      "key_strengths": ["价格优势", "品牌认知度高", "产能稳定"],
+      "known_weaknesses": ["智驾弱", "座舱过时", "竞品压力大"],
+      "estimated_sales_monthly": 18000
+    },
+    {
+      "name": "极氪001",
+      "price_band": [20.99, 32.99],
+      "key_strengths": ["设计极致", "驾驶性强", "选装自由"],
+      "known_weaknesses": ["品牌知名度有限", "价格偏高", "后排空间一般"],
+      "estimated_sales_monthly": 8000
+    }
+  ],
+  
+  "consumer_agent_count": 800,
+  "simulation_cycles_per_month": 40,
+  
+  "cost_ceiling_per_unit": 14,
+  
+  "must_have_features": [],
+  "cannot_have_features": [
+    "燃油版",
+    "增程版（纯电定位）"
+  ],
+  
+  "brand_positioning": "待定义（这是规划阶段，由AutoOracle建议）",
+  "brand_taboos": [],
+  
+  "_planning_questions": [
+    "24个月后，20-25万纯电轿车市场的格局会如何演变？",
+    "我们的产品应该定位在哪个细分人群？",
+    "必须具备哪些配置才能在特斯拉/小米/比亚迪的夹击中生存？",
+    "定价策略：是打性价比还是走品牌溢价路线？",
+    "差异化主轴应该是什么？"
+  ]
+}

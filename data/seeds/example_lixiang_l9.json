@@ -1,0 +1,86 @@
+{
+  "_comment": "AutoOracle 种子数据示例 — 理想L9 12个月产品规划",
+  "_usage": "python main.py --seed data/seeds/example_lixiang_l9.json",
+  
+  "product_name": "理想L9 2026款规划",
+  "planning_mode": "existing",
+  "planning_horizon_months": 12,
+  
+  "target_product": {
+    "name": "理想L9",
+    "price_band": [45.98, 45.98],
+    "body_style": "SUV",
+    "powertrain": "增程",
+    "target_segment": "luxury",
+    "current_configs": {
+      "noa_capability": "高速+快速路NOA",
+      "screen_count": 2,
+      "third_row": true,
+      "lidar": false,
+      "hud": true,
+      "air_suspension": true,
+      "power_kw": 330,
+      "range_km": 1315,
+      "brand_tier": "premium_domestic"
+    },
+    "current_sales_monthly": 20000,
+    "user_pain_points": [
+      "城市NOA覆盖不够全面",
+      "第三排腿部空间偏小",
+      "座舱交互有时卡顿",
+      "外观过于家用，缺乏运动感"
+    ]
+  },
+  
+  "primary_competitors": [
+    {
+      "name": "问界M9",
+      "price_band": [46.98, 56.98],
+      "key_strengths": ["华为ADS2.0智驾", "鸿蒙座舱", "品牌快速上升"],
+      "known_weaknesses": ["增程油耗略高", "空间不如L9", "品牌底蕴尚浅"],
+      "estimated_sales_monthly": 16000,
+      "upcoming_refresh": "2025年底ADS3.0全国NOA"
+    },
+    {
+      "name": "宝马X5",
+      "price_band": [59.99, 89.99],
+      "key_strengths": ["品牌溢价最强", "驾驶质感", "豪华感"],
+      "known_weaknesses": ["智驾落后", "座舱科技感差", "价格高"],
+      "estimated_sales_monthly": 8000
+    },
+    {
+      "name": "蔚来ES8",
+      "price_band": [54.99, 64.99],
+      "key_strengths": ["换电体验独特", "服务极致", "车主社区强"],
+      "known_weaknesses": ["价格偏高", "换电站密度限制", "保值率问题"],
+      "estimated_sales_monthly": 5000
+    },
+    {
+      "name": "特斯拉Model X",
+      "price_band": [89.99, 104.99],
+      "key_strengths": ["FSD潜力", "品牌科技感", "鹰翼门辨识度"],
+      "known_weaknesses": ["价格太高", "空间不如对手", "服务体验差"],
+      "estimated_sales_monthly": 2000
+    }
+  ],
+  
+  "consumer_agent_count": 500,
+  "simulation_cycles_per_month": 30,
+  
+  "cost_ceiling_per_unit": 28,
+  
+  "must_have_features": [
+    "增程动力系统",
+    "第三排座椅"
+  ],
+  "cannot_have_features": [
+    "纯燃油版本"
+  ],
+  
+  "brand_positioning": "家庭出行的最优解，兼顾空间、安全、科技与长途无焦虑",
+  "brand_taboos": [
+    "不能做跑车化设计，偏离家庭属性",
+    "不能用低质感内饰材料",
+    "不能主动挑起价格战破坏品牌调性"
+  ]
+}
